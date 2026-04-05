@@ -14,6 +14,9 @@ dependencies = [
 packages = [{include = "min_approval", from = "src"}]
 
 
+[tool.poetry.group.dev.dependencies]
+approvaltests-minimal = "17.1.1"
+
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
