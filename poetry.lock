@@ -2,14 +2,14 @@
 
 [[package]]
 name = "approvaltests-minimal"
-version = "17.1.1"
+version = "17.4.1"
 description = "Assertion/verification library to aid testing with the minimal required dependencies + the ability to opt in for the others "
 optional = false
 python-versions = ">=3.8"
 groups = ["dev"]
 files = [
-    {file = "approvaltests_minimal-17.1.1-py3-none-any.whl", hash = "sha256:27802241204cd4bad8b60dd9bb32557c790e6c0fe6e345d9332c0b304d3c5052"},
-    {file = "approvaltests_minimal-17.1.1.tar.gz", hash = "sha256:df8b75cf72558ca4ceb1d8935fa86f534fa65d36c6a054b1f0e24dce26e347df"},
+    {file = "approvaltests_minimal-17.4.1-py3-none-any.whl", hash = "sha256:a01c88e656662f08e3b79d947ad5299099f3bd272fa11cbd7e8fb40474b95d72"},
+    {file = "approvaltests_minimal-17.4.1.tar.gz", hash = "sha256:3eb20ec33955831563639c8a9177c3f8bc989e10ed0fa7b04a16effb5c0d7f03"},
 ]
 
 [package.dependencies]
@@ -348,4 +348,4 @@ zstd = ["backports-zstd (>=1.0.0) ; python_version < \"3.14\""]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.12"
-content-hash = "775b570e509c5c2a1a4ebb9c2a3c3cd0773ee8d034fbddd2c7a6432b9b6e00f1"
+content-hash = "371792ed0984c3f9f80948c0d2a46a570925b5dd67b4f77155ef8370a123794a"
