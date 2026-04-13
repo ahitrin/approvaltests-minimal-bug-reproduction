@@ -15,7 +15,8 @@ packages = [{include = "min_approval", from = "src"}]
 
 
 [tool.poetry.group.dev.dependencies]
-approvaltests-minimal = "17.2.0"
+approvaltests-minimal = "^17.2.0"
+approval-utilities = "^17.4.3"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
