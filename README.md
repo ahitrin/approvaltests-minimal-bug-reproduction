@@ -20,3 +20,5 @@ Results:
       ModuleNotFoundError: No module named 'approval_utilities.utilities.multiline_string_utils'
 
 ```
+
+**UPD**: Issue has been fixed in `approvaltests-minimal==18.0.0`.
